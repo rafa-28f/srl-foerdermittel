@@ -1,0 +1,166 @@
+{
+  "stand": "2026-07-15",
+  "hinweis": "Automatisiert monatlich recherchiert. Keine Gewähr für Vollständigkeit oder Richtigkeit. Vor jeder Kundenzusage über den Quell-Link selbst prüfen.",
+  "bundeslaender": [
+    {
+      "name": "Schleswig-Holstein",
+      "status": "gut_nutzbar",
+      "programm": "Weiterbildungsbonus",
+      "foerderhoehe": "bis 60 %, max. 5.000 € pro Weiterbildung, mehrere Weiterbildungen/Jahr möglich",
+      "antragsstelle": "IB.SH (Investitionsbank Schleswig-Holstein)",
+      "quelle_url": "https://www.ib-sh.de/produkt/a3-weiterbildungsbonus-schleswig-holstein/",
+      "zfu_pflicht": "ja, explizit bestätigt",
+      "hinweis": "Bester Fit — Förderperiode bis 31.12.2028."
+    },
+    {
+      "name": "Brandenburg",
+      "status": "gut_nutzbar",
+      "programm": "Bildungsscheck / Weiterbildungsrichtlinie 2026",
+      "foerderhoehe": "bis 60 % Zuschuss für Beschäftigte, kein Höchstbetrag mehr (Deckel seit Jan. 2026 aufgehoben)",
+      "antragsstelle": "ILB (Investitionsbank des Landes Brandenburg)",
+      "quelle_url": "https://www.ilb.de/de/weiterbildungsrichtlinie-2026/",
+      "zfu_pflicht": "nicht dokumentiert",
+      "hinweis": "Anträge bis 30.06.2027."
+    },
+    {
+      "name": "Nordrhein-Westfalen",
+      "status": "gut_nutzbar",
+      "programm": "Bildungsscheck 2.0",
+      "foerderhoehe": "50 %, max. 500 €/Kalenderjahr, Einkommensgrenze 50.000 € (100.000 € Ehepaare)",
+      "antragsstelle": "ESF-Onlineportal NRW / MAGS NRW",
+      "quelle_url": "https://www.weiterbildung.nrw.de/buergerinnen/finanzierung/bildungsscheck-2",
+      "zfu_pflicht": "nicht erwähnt",
+      "hinweis": "Fernlehrgang-Eignung nicht explizit bestätigt — vor Zusage klären: bildungsscheck@gib.nrw.de"
+    },
+    {
+      "name": "Rheinland-Pfalz",
+      "status": "gut_nutzbar",
+      "programm": "QualiScheck",
+      "foerderhoehe": "bis 60 %, max. 1.500 €/Jahr",
+      "antragsstelle": "ESF-Verwaltungsbehörde RLP",
+      "quelle_url": "https://esf.rlp.de/berufliche-weiterbildung/qualischeck",
+      "zfu_pflicht": "nicht explizit dokumentiert",
+      "hinweis": "Vorab-Check-Tool auf der Seite nutzen."
+    },
+    {
+      "name": "Sachsen-Anhalt",
+      "status": "gut_nutzbar",
+      "programm": "WEITERBILDUNG – Individuell",
+      "foerderhoehe": "bis 90 %, max. 25.000 €, Einkommensgrenze 77.400 €",
+      "antragsstelle": "Investitionsbank Sachsen-Anhalt",
+      "quelle_url": "https://www.ib-sachsen-anhalt.de/de/privatpersonen/weiterbildung/weiterbildung-individuell",
+      "zfu_pflicht": "nicht explizit erwähnt",
+      "hinweis": "⚠️ Verifizieren: BGH-Urteil vom 12.06.2025 hat neue Regelungen für Online-Formate gebracht. Vor Zusage telefonisch klären: 0800/56 007 57."
+    },
+    {
+      "name": "Mecklenburg-Vorpommern",
+      "status": "eingeschraenkt",
+      "programm": "Bildungsscheck für Unternehmen",
+      "foerderhoehe": "50 %, max. 3.000 €, min. 300 € Gesamtkosten",
+      "antragsstelle": "GSA Schwerin",
+      "quelle_url": "https://www.gsa-schwerin.de/foerderung/bildungsschecks-fuer-unternehmen",
+      "zfu_pflicht": "ja, aber nur der ZFU-genehmigte Präsenzanteil ist förderfähig",
+      "hinweis": "Nur der Arbeitgeber kann beantragen, nicht die Teilnehmerin selbst."
+    },
+    {
+      "name": "Saarland",
+      "status": "eingeschraenkt",
+      "programm": "Kompetenz durch Weiterbildung (KdW)",
+      "foerderhoehe": "40 %, max. 2.000 €/Teilnehmer",
+      "antragsstelle": "FITT gGmbH (KdW-Servicestelle)",
+      "quelle_url": "https://weiterbildungsportal.saarland/unternehmen/foerderung/kompetenz-durch-weiterbildung-kdw/",
+      "zfu_pflicht": "nicht erwähnt",
+      "hinweis": "Nur KMU als Antragsteller, nicht die Einzelperson. E-Learning ist ausdrücklich förderfähig."
+    },
+    {
+      "name": "Hamburg",
+      "status": "unklar",
+      "programm": "Weiterbildungsbonus PLUS",
+      "foerderhoehe": "40 %, max. 750 €/Jahr (letzter bekannter Stand)",
+      "antragsstelle": "zwei P PLAN:PERSONAL gGmbH",
+      "quelle_url": "https://www.zwei-p.org/weiterbildungsbonus",
+      "zfu_pflicht": "nicht dokumentiert",
+      "hinweis": "⚠️ Verifizieren: offizielle Projektlaufzeit war bis 31.12.2025, Verlängerung nicht bestätigt. Telefon: 040/3346321-11"
+    },
+    {
+      "name": "Baden-Württemberg",
+      "status": "nicht_nutzbar",
+      "programm": "ESF Fachkurse-Förderung",
+      "foerderhoehe": "30–70 % je nach Alter/Qualifikation (bis 31.08.2026), danach einheitlich 45 %, max. 6.000 €",
+      "antragsstelle": "L-Bank",
+      "quelle_url": "https://www.esf-bw.de/projekte-und-programme-umsetzen/foerderbereich-wirtschaft/foerderprogramm-fachkurse",
+      "zfu_pflicht": "irrelevant",
+      "hinweis": "Fernlehrgänge sind explizit ausgeschlossen. Nur Bildungsträger, nicht Einzelpersonen, antragsberechtigt."
+    },
+    {
+      "name": "Bayern",
+      "status": "nicht_nutzbar",
+      "programm": "Bayerischer Bildungsscheck",
+      "foerderhoehe": "Pauschal 500 € (nur Digitalisierungs-Weiterbildungen)",
+      "antragsstelle": "komm weiter in B@yern",
+      "quelle_url": "https://www.kommweiter.bayern.de/privatpersonen/foerderung-weiterbildung/",
+      "zfu_pflicht": "thematisch nicht einschlägig",
+      "hinweis": "Kein allgemeines Landesprogramm, nur Digitalisierungs-Fokus."
+    },
+    {
+      "name": "Berlin",
+      "status": "nicht_nutzbar",
+      "programm": "kein Landesprogramm bekannt",
+      "foerderhoehe": "—",
+      "antragsstelle": "—",
+      "quelle_url": "https://www.berlin.de/sen/arbeiten/",
+      "zfu_pflicht": "n/a",
+      "hinweis": "Bildungsprämie (Bundesprogramm) seit 31.12.2021 ausgelaufen, kein Nachfolgeprogramm gefunden."
+    },
+    {
+      "name": "Bremen",
+      "status": "nicht_nutzbar",
+      "programm": "Qualifizierungsbonus für Beschäftigte",
+      "foerderhoehe": "200 €/Monat für an-/ungelernte Beschäftigte",
+      "antragsstelle": "LabeW Bremen",
+      "quelle_url": "https://www.esfplus.bremen.de/foerderperiode-2021-2027/foerderung-esf-plus/antrags-und-nachweisunterlagen/qualifizierungsbonus-fuer-beschaeftigte-26204",
+      "zfu_pflicht": "nicht dokumentiert",
+      "hinweis": "Ausgelaufen (Antragsfrist war 30.11.2025), Zielgruppe passt ohnehin nicht."
+    },
+    {
+      "name": "Hessen",
+      "status": "nicht_nutzbar",
+      "programm": "Qualifizierungsscheck (ProAbschluss) — eingestellt",
+      "foerderhoehe": "war 50 %, max. 4.000 €",
+      "antragsstelle": "RP Gießen / Wibank",
+      "quelle_url": "https://rp-giessen.hessen.de",
+      "zfu_pflicht": "—",
+      "hinweis": "Seit 01.01.2022 keine neuen Anträge, kein Nachfolgeprogramm für Fernlehrgänge gefunden."
+    },
+    {
+      "name": "Niedersachsen",
+      "status": "nicht_nutzbar",
+      "programm": "Weiterbildung in Niedersachsen (WiN) — ausgelaufen",
+      "foerderhoehe": "war bis 50 %, min. 1.000 €",
+      "antragsstelle": "NBank",
+      "quelle_url": "https://www.nbank.de/F%C3%B6rderprogramme/Ausgelaufene-F%C3%B6rderungen/Weiterbildung-in-Niedersachsen-(ausgelaufen).html",
+      "zfu_pflicht": "—",
+      "hinweis": "Ausgelaufen seit 30.06.2023, keine Nachfolge für Einzelpersonen gefunden."
+    },
+    {
+      "name": "Sachsen",
+      "status": "nicht_nutzbar",
+      "programm": "Weiterbildungsscheck (individuell) — ausgesetzt",
+      "foerderhoehe": "war bis 80 %",
+      "antragsstelle": "SAB (Sächsische Aufbaubank)",
+      "quelle_url": "https://sab.sachsen.de/en/berufliche-weiterbildung-individuell-berufsbezogene-weiterbildung",
+      "zfu_pflicht": "—",
+      "hinweis": "Wegen Haushaltssperre 2025/2026 ausgesetzt, kein Enddatum bekannt."
+    },
+    {
+      "name": "Thüringen",
+      "status": "nicht_nutzbar",
+      "programm": "Weiterbildungsscheck — pausiert",
+      "foerderhoehe": "war bis 50 %, max. 1.000 €",
+      "antragsstelle": "Thüringer Landesverwaltungsamt (TLVwA)",
+      "quelle_url": "https://www.aw-landesverwaltungsamt.thueringen.de/foerderung/foerderung-a-z/weiterbildungsscheck",
+      "zfu_pflicht": "—",
+      "hinweis": "Wegen Richtlinienänderung pausiert, Wiederaufnahme voraussichtlich Herbst 2026."
+    }
+  ]
+}
