@@ -1,5 +1,5 @@
 {
-  "stand": "2026-07-15",
+  "stand": "2026-10-01",
   "hinweis": "Automatisiert monatlich recherchiert. Keine Gewähr für Vollständigkeit oder Richtigkeit. Vor jeder Kundenzusage über den Quell-Link selbst prüfen.",
   "bundeslaender": [
     {
@@ -10,7 +10,7 @@
       "antragsstelle": "IB.SH (Investitionsbank Schleswig-Holstein)",
       "quelle_url": "https://www.ib-sh.de/produkt/a3-weiterbildungsbonus-schleswig-holstein/",
       "zfu_pflicht": "ja, explizit bestätigt",
-      "hinweis": "Bester Fit — Förderperiode bis 31.12.2028."
+      "hinweis": "Bester Fit — Förderperiode bis 31.12.2028. Programmänderungen zum 02.02.2026 (positiv). AZAV-Zertifizierung des Trägers erforderlich — SRL erfüllt das."
     },
     {
       "name": "Brandenburg",
@@ -20,7 +20,7 @@
       "antragsstelle": "ILB (Investitionsbank des Landes Brandenburg)",
       "quelle_url": "https://www.ilb.de/de/weiterbildungsrichtlinie-2026/",
       "zfu_pflicht": "nicht dokumentiert",
-      "hinweis": "Anträge bis 30.06.2027."
+      "hinweis": "Anträge bis 30.06.2027. Fernlehrgang-Eignung nicht explizit dokumentiert — vor Zusage klären."
     },
     {
       "name": "Nordrhein-Westfalen",
@@ -29,8 +29,8 @@
       "foerderhoehe": "50 %, max. 500 €/Kalenderjahr, Einkommensgrenze 50.000 € (100.000 € Ehepaare)",
       "antragsstelle": "ESF-Onlineportal NRW / MAGS NRW",
       "quelle_url": "https://www.weiterbildung.nrw.de/buergerinnen/finanzierung/bildungsscheck-2",
-      "zfu_pflicht": "nicht erwähnt",
-      "hinweis": "Fernlehrgang-Eignung nicht explizit bestätigt — vor Zusage klären: bildungsscheck@gib.nrw.de"
+      "zfu_pflicht": "ja — ZFU-akkreditierte Fernlehrgänge laut offiziellem Informationsblatt (April 2026) explizit förderfähig",
+      "hinweis": "⚠️ Verifizieren: Ab 01.09.2026 möglicherweise Einschränkungen bei bestimmten Formaten — aktuelle Konditionen vor Zusage prüfen: bildungsscheck@gib.nrw.de"
     },
     {
       "name": "Rheinland-Pfalz",
@@ -40,7 +40,7 @@
       "antragsstelle": "ESF-Verwaltungsbehörde RLP",
       "quelle_url": "https://esf.rlp.de/berufliche-weiterbildung/qualischeck",
       "zfu_pflicht": "nicht explizit dokumentiert",
-      "hinweis": "Vorab-Check-Tool auf der Seite nutzen."
+      "hinweis": "Antragsberechtigt: alle Beschäftigten mit Wohnsitz/Arbeitstätte in RLP, unabhängig vom Einkommen. Fernlehrgang-Eignung nicht explizit dokumentiert — Vorab-Check-Tool auf der Seite nutzen."
     },
     {
       "name": "Sachsen-Anhalt",
@@ -50,17 +50,27 @@
       "antragsstelle": "Investitionsbank Sachsen-Anhalt",
       "quelle_url": "https://www.ib-sachsen-anhalt.de/de/privatpersonen/weiterbildung/weiterbildung-individuell",
       "zfu_pflicht": "nicht explizit erwähnt",
-      "hinweis": "⚠️ Verifizieren: BGH-Urteil vom 12.06.2025 hat neue Regelungen für Online-Formate gebracht. Vor Zusage telefonisch klären: 0800/56 007 57."
+      "hinweis": "Fernlehrgänge explizit als förderfähiges Format bestätigt. ⚠️ Verifizieren: BGH-Urteil 06/2025 zu Online-Formaten — aktuelle Auswirkungen unklar. Vor Zusage telefonisch klären: 0800/56 007 57."
+    },
+    {
+      "name": "Hamburg",
+      "status": "gut_nutzbar",
+      "programm": "Weiterbildungsbonus PLUS",
+      "foerderhoehe": "50 %, max. 750 €/Jahr (Handwerk: bis 75 %, max. 1.000 €)",
+      "antragsstelle": "zwei P PLAN:PERSONAL gGmbH",
+      "quelle_url": "https://www.zwei-p.org/weiterbildungsbonus",
+      "zfu_pflicht": "nicht dokumentiert",
+      "hinweis": "Programmlaufzeit bestätigt 01.01.2026–31.12.2028. Selbstständige mit Wohnsitz/Betrieb in Hamburg antragsberechtigt. ⚠️ Verifizieren: Fernlehrgang-Eignung nicht explizit bestätigt — vor Zusage klären: 040/3346321-11"
     },
     {
       "name": "Mecklenburg-Vorpommern",
       "status": "eingeschraenkt",
       "programm": "Bildungsscheck für Unternehmen",
-      "foerderhoehe": "50 %, max. 3.000 €, min. 300 € Gesamtkosten",
+      "foerderhoehe": "50 %, max. 3.000 € (abschlussorientierte Weiterbildung), min. 300 € Gesamtkosten",
       "antragsstelle": "GSA Schwerin",
       "quelle_url": "https://www.gsa-schwerin.de/foerderung/bildungsschecks-fuer-unternehmen",
       "zfu_pflicht": "ja, aber nur der ZFU-genehmigte Präsenzanteil ist förderfähig",
-      "hinweis": "Nur der Arbeitgeber kann beantragen, nicht die Teilnehmerin selbst."
+      "hinweis": "Nur der Arbeitgeber kann beantragen, nicht die Teilnehmerin selbst. Programm läuft bis 2027 (ESF+)."
     },
     {
       "name": "Saarland",
@@ -70,27 +80,17 @@
       "antragsstelle": "FITT gGmbH (KdW-Servicestelle)",
       "quelle_url": "https://weiterbildungsportal.saarland/unternehmen/foerderung/kompetenz-durch-weiterbildung-kdw/",
       "zfu_pflicht": "nicht erwähnt",
-      "hinweis": "Nur KMU als Antragsteller, nicht die Einzelperson. E-Learning ist ausdrücklich förderfähig."
-    },
-    {
-      "name": "Hamburg",
-      "status": "unklar",
-      "programm": "Weiterbildungsbonus PLUS",
-      "foerderhoehe": "40 %, max. 750 €/Jahr (letzter bekannter Stand)",
-      "antragsstelle": "zwei P PLAN:PERSONAL gGmbH",
-      "quelle_url": "https://www.zwei-p.org/weiterbildungsbonus",
-      "zfu_pflicht": "nicht dokumentiert",
-      "hinweis": "⚠️ Verifizieren: offizielle Projektlaufzeit war bis 31.12.2025, Verlängerung nicht bestätigt. Telefon: 040/3346321-11"
+      "hinweis": "Nur KMU als Antragsteller, nicht die Einzelperson. E-Learning ist ausdrücklich förderfähig genannt."
     },
     {
       "name": "Baden-Württemberg",
       "status": "nicht_nutzbar",
       "programm": "ESF Fachkurse-Förderung",
-      "foerderhoehe": "30–70 % je nach Alter/Qualifikation (bis 31.08.2026), danach einheitlich 45 %, max. 6.000 €",
+      "foerderhoehe": "einheitlich 45 % ab 01.09.2026, max. 6.000 €",
       "antragsstelle": "L-Bank",
       "quelle_url": "https://www.esf-bw.de/projekte-und-programme-umsetzen/foerderbereich-wirtschaft/foerderprogramm-fachkurse",
       "zfu_pflicht": "irrelevant",
-      "hinweis": "Fernlehrgänge sind explizit ausgeschlossen. Nur Bildungsträger, nicht Einzelpersonen, antragsberechtigt."
+      "hinweis": "Fernlehrgänge sind explizit ausgeschlossen. Nur Bildungsträger, nicht Einzelpersonen, antragsberechtigt. Kein alternatives Landesprogramm für Einzelpersonen gefunden."
     },
     {
       "name": "Bayern",
@@ -100,7 +100,7 @@
       "antragsstelle": "komm weiter in B@yern",
       "quelle_url": "https://www.kommweiter.bayern.de/privatpersonen/foerderung-weiterbildung/",
       "zfu_pflicht": "thematisch nicht einschlägig",
-      "hinweis": "Kein allgemeines Landesprogramm, nur Digitalisierungs-Fokus."
+      "hinweis": "Kein allgemeines Landesprogramm, nur Digitalisierungs-Fokus. Kein neues Programm für allgemeine berufliche Weiterbildung / Fernlehrgänge gefunden."
     },
     {
       "name": "Berlin",
@@ -110,27 +110,27 @@
       "antragsstelle": "—",
       "quelle_url": "https://www.berlin.de/sen/arbeiten/",
       "zfu_pflicht": "n/a",
-      "hinweis": "Bildungsprämie (Bundesprogramm) seit 31.12.2021 ausgelaufen, kein Nachfolgeprogramm gefunden."
+      "hinweis": "Bildungsprämie (Bundesprogramm) seit 31.12.2021 ausgelaufen, kein Nachfolgeprogramm für Einzelpersonen/Fernlehrgänge gefunden."
     },
     {
       "name": "Bremen",
       "status": "nicht_nutzbar",
-      "programm": "Qualifizierungsbonus für Beschäftigte",
-      "foerderhoehe": "200 €/Monat für an-/ungelernte Beschäftigte",
-      "antragsstelle": "LabeW Bremen",
-      "quelle_url": "https://www.esfplus.bremen.de/foerderperiode-2021-2027/foerderung-esf-plus/antrags-und-nachweisunterlagen/qualifizierungsbonus-fuer-beschaeftigte-26204",
+      "programm": "Bremer Bildungsscheck — aktuell nicht verfügbar",
+      "foerderhoehe": "—",
+      "antragsstelle": "ibs Bremen / Handelskammer Bremen",
+      "quelle_url": "https://www.ibs-bremen.de/foerderung/bremer-bildungsscheck/",
       "zfu_pflicht": "nicht dokumentiert",
-      "hinweis": "Ausgelaufen (Antragsfrist war 30.11.2025), Zielgruppe passt ohnehin nicht."
+      "hinweis": "Bremer Bildungsscheck laut ibs-Bremen aktuell nicht verfügbar. Zielgruppe (Kleinstbetriebe, Menschen ohne Berufsabschluss) passt ohnehin nicht für SRL-Kurse."
     },
     {
       "name": "Hessen",
       "status": "nicht_nutzbar",
       "programm": "Qualifizierungsscheck (ProAbschluss) — eingestellt",
-      "foerderhoehe": "war 50 %, max. 4.000 €",
-      "antragsstelle": "RP Gießen / Wibank",
+      "foerderhoehe": "war 50 %, max. 500 €",
+      "antragsstelle": "Weiterbildung Hessen e.V.",
       "quelle_url": "https://rp-giessen.hessen.de",
       "zfu_pflicht": "—",
-      "hinweis": "Seit 01.01.2022 keine neuen Anträge, kein Nachfolgeprogramm für Fernlehrgänge gefunden."
+      "hinweis": "Seit 01.01.2022 keine neuen Anträge, kein Nachfolgeprogramm für Fernlehrgänge/Einzelpersonen gefunden."
     },
     {
       "name": "Niedersachsen",
@@ -140,7 +140,7 @@
       "antragsstelle": "NBank",
       "quelle_url": "https://www.nbank.de/F%C3%B6rderprogramme/Ausgelaufene-F%C3%B6rderungen/Weiterbildung-in-Niedersachsen-(ausgelaufen).html",
       "zfu_pflicht": "—",
-      "hinweis": "Ausgelaufen seit 30.06.2023, keine Nachfolge für Einzelpersonen gefunden."
+      "hinweis": "WiN ausgelaufen seit 30.06.2023. KOMPASS-Programm (für Freiberufliche und Selbstständige, bis zu 4.500 €/Jahr) war bis April 2026 aktiv — jetzt ebenfalls abgelaufen. Kein aktuelles Landesprogramm für Einzelpersonen bekannt."
     },
     {
       "name": "Sachsen",
@@ -150,7 +150,7 @@
       "antragsstelle": "SAB (Sächsische Aufbaubank)",
       "quelle_url": "https://sab.sachsen.de/en/berufliche-weiterbildung-individuell-berufsbezogene-weiterbildung",
       "zfu_pflicht": "—",
-      "hinweis": "Wegen Haushaltssperre 2025/2026 ausgesetzt, kein Enddatum bekannt."
+      "hinweis": "Wegen Haushaltssperre Doppelhaushalt 2025/2026 ausgesetzt, keine Annahme von Anträgen. Keine Wiederaufnahme in Sicht."
     },
     {
       "name": "Thüringen",
@@ -160,7 +160,7 @@
       "antragsstelle": "Thüringer Landesverwaltungsamt (TLVwA)",
       "quelle_url": "https://www.aw-landesverwaltungsamt.thueringen.de/foerderung/foerderung-a-z/weiterbildungsscheck",
       "zfu_pflicht": "—",
-      "hinweis": "Wegen Richtlinienänderung pausiert, Wiederaufnahme voraussichtlich Herbst 2026."
+      "hinweis": "Wegen Richtlinienänderung pausiert. Wiederaufnahme für Herbst 2026 angekündigt — per Oktober 2026 noch nicht bestätigt. Fernunterricht war laut alter Richtlinie ausdrücklich förderfähig. TLVwA-Seite auf Wiederaufnahme prüfen."
     }
   ]
 }
